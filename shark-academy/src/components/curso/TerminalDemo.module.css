@@ -1,0 +1,28 @@
+.demo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: var(--esp-4); }
+.misiones { display: grid; align-content: start; gap: var(--esp-2); padding: var(--esp-4); border-radius: var(--radio-m); background: var(--c-suave, var(--fondo-suave)); }
+.misiones ol { display: grid; gap: var(--esp-2); margin: 0; padding: 0; list-style: none; font-size: var(--fs-peque); }
+.misiones :global(.boton) { justify-self: start; }
+.tituloMisiones { display: flex; justify-content: space-between; margin: 0; font-weight: 700; color: var(--c-texto, var(--texto)); }
+.actual { font-weight: 700; color: var(--c-texto, var(--texto)); }
+.cumplida { color: var(--menta-texto); }
+.bravo { margin: 0; font-weight: 700; color: var(--menta-texto); animation: aparecer var(--duracion) ease-out both; }
+
+.terminal { overflow: hidden; border-radius: var(--radio-m); background: var(--codigo-fondo); box-shadow: var(--sombra-2); }
+.barra { display: flex; gap: 6px; padding: var(--esp-2) var(--esp-3); background: rgb(255 255 255 / 0.06); }
+.barra span { inline-size: 0.7rem; block-size: 0.7rem; border-radius: var(--radio-total); background: var(--coral); }
+.barra span:nth-child(2) { background: var(--sol); }
+.barra span:nth-child(3) { background: var(--menta); }
+
+.pantalla { display: grid; align-content: start; gap: var(--esp-1); block-size: 16rem; overflow-y: auto; padding: var(--esp-3); font-family: var(--fuente-codigo); font-size: var(--fs-peque); }
+.pantalla pre { margin: 0; white-space: pre-wrap; font: inherit; }
+.comando { color: var(--codigo-texto); }
+.salida { color: var(--codigo-suave); }
+.error { color: var(--codigo-error); }
+.entrada { display: flex; gap: var(--esp-2); }
+.prompt { flex-shrink: 0; color: var(--codigo-ok); }
+.entrada input { flex: 1; min-inline-size: 0; border: 0; background: none; color: var(--codigo-texto); font: inherit; outline: none; caret-color: var(--codigo-ok); }
+.terminal:focus-within { outline: var(--foco); outline-offset: 2px; }
+
+@container (width < 40rem) {
+  .demo { grid-template-columns: 1fr; }
+}

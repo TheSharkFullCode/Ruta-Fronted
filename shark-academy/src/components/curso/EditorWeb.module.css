@@ -1,0 +1,24 @@
+.editor { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--esp-4); }
+.panel { display: grid; grid-template-rows: auto 1fr; overflow: hidden; border: var(--borde); border-radius: var(--radio-m); }
+.cabeza { display: flex; justify-content: space-between; align-items: center; margin: 0; padding: var(--esp-2) var(--esp-3); background: var(--c-suave, var(--fondo-suave)); color: var(--c-texto, var(--texto)); font-size: var(--fs-peque); font-weight: 700; }
+.reiniciar { border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+
+.codigo {
+  min-block-size: 18rem;
+  padding: var(--esp-3);
+  border: 0;
+  background: var(--codigo-fondo);
+  color: var(--codigo-texto);
+  font-family: var(--fuente-codigo);
+  font-size: var(--fs-peque);
+  line-height: 1.6;
+  resize: vertical;
+  tab-size: 2;
+}
+
+.codigo:focus-visible { outline: var(--foco); outline-offset: -3px; }
+.resultado { inline-size: 100%; min-block-size: 18rem; block-size: 100%; border: 0; background: var(--blanco); }
+
+@container (width < 40rem) {
+  .editor { grid-template-columns: 1fr; }
+}

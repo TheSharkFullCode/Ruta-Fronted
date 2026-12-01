@@ -1,0 +1,26 @@
+.tarjeta {
+  display: grid;
+  align-content: start;
+  gap: var(--esp-3);
+  padding: var(--esp-5);
+  border: var(--borde);
+  border-top: var(--grosor-acento) solid var(--c-fuerte);
+  border-radius: var(--radio-l);
+  background: var(--fondo);
+  box-shadow: var(--sombra-1);
+  transition: transform var(--duracion) ease;
+}
+
+.tarjeta:hover { transform: var(--elevar); }
+.tarjeta p { margin: 0; }
+.pronto { background: var(--fondo-suave); }
+.cabeza { display: flex; align-items: center; gap: var(--esp-3); }
+.cabeza h3 { font-size: var(--fs-h3); }
+.numero { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--c-texto); }
+.porcentaje { margin-left: auto; font-family: var(--fuente-titulo); font-size: 1.4rem; color: var(--c-texto); }
+.etiqueta { margin-left: auto; padding: 2px var(--esp-2); border-radius: var(--radio-total); background: var(--c-suave); color: var(--c-texto); font-size: 0.75rem; font-weight: 700; white-space: nowrap; }
+
+.lecciones { display: flex; flex-wrap: wrap; gap: var(--esp-1) var(--esp-2); margin: 0; padding: 0; list-style: none; font-size: var(--fs-peque); }
+.lecciones li { padding: 2px var(--esp-2); border-radius: var(--radio-total); background: var(--c-suave); color: var(--c-texto); }
+.lecciones a { color: inherit; font-weight: 600; text-decoration: none; }
+.lecciones a:hover { text-decoration: underline; }

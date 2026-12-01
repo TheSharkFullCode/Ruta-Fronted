@@ -1,0 +1,26 @@
+.inicio { display: grid; gap: var(--esp-7); padding-block: var(--esp-6) var(--esp-8); }
+
+.heroe { display: flex; flex-wrap: wrap-reverse; align-items: center; justify-content: space-between; gap: var(--esp-6); }
+.textoHeroe { display: grid; flex: 1 1 28rem; gap: var(--esp-4); }
+.textoHeroe p { margin: 0; }
+.titulo { font-size: clamp(2.2rem, 5vw, 3.8rem); }
+.lema { max-inline-size: 52ch; font-size: var(--fs-cita); color: var(--texto-suave); }
+.progreso { display: grid; gap: var(--esp-1); max-inline-size: 30rem; }
+.acciones { display: flex; flex-wrap: wrap; gap: var(--esp-2); }
+
+.seccion { margin-bottom: var(--esp-4); font-size: var(--fs-h2); }
+
+.como { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: var(--esp-4); margin: 0; padding: 0; list-style: none; }
+
+.como li {
+  display: grid;
+  justify-items: start;
+  gap: var(--esp-2);
+  padding: var(--esp-4);
+  border-radius: var(--radio-l);
+  background: var(--c-suave);
+}
+
+.como strong { font-family: var(--fuente-titulo); font-size: var(--fs-h3); color: var(--c-texto); }
+
+.mapa { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: var(--esp-4); margin: 0; padding: 0; list-style: none; }

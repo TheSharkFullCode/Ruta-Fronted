@@ -1,0 +1,27 @@
+.concepto { display: grid; gap: var(--esp-3); max-inline-size: 72ch; }
+.concepto p { margin: 0; }
+.tituloConcepto { font-size: var(--fs-h3); color: var(--c-texto, var(--texto)); }
+.subtitulo { font-weight: 700; color: var(--c-texto, var(--texto)); }
+
+.concepto :not(pre) > code, .explicacion code, .puntos code {
+  padding: 1px 6px;
+  border-radius: var(--radio-s);
+  background: var(--c-suave, var(--fondo-suave));
+  color: var(--c-texto, var(--texto));
+  font-family: var(--fuente-codigo);
+  font-size: 0.9em;
+}
+
+.puntos { display: grid; gap: var(--esp-2); margin: 0; padding-left: var(--esp-5); }
+.puntos li::marker { color: var(--c-fuerte, var(--primario)); }
+
+.explicacion {
+  display: grid;
+  gap: var(--esp-2);
+  margin: 0;
+  padding: var(--esp-3) var(--esp-3) var(--esp-3) var(--esp-6);
+  border-radius: var(--radio-m);
+  background: var(--fondo-suave);
+}
+.demoCaja { display: grid; gap: var(--esp-3); }
+.demoCaja p { margin: 0; }

@@ -1,0 +1,33 @@
+.barra, .contenido { grid-column: 1 / -1; }
+.contenido { display: grid; gap: var(--esp-6); }
+
+.indice {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--esp-4);
+  padding: var(--esp-5);
+  border-radius: var(--radio-l);
+  background: var(--c-suave);
+}
+
+.indice ul { display: grid; gap: var(--esp-1); margin: var(--esp-2) 0 0; padding-left: var(--esp-4); font-size: var(--fs-peque); }
+.indice a { color: var(--c-texto); }
+.indiceLeccion { font-weight: 700; }
+
+.leccion {
+  container-type: inline-size;
+  display: grid;
+  gap: var(--esp-5);
+  padding: var(--esp-6);
+  border: var(--borde);
+  border-top: var(--grosor-acento) solid var(--c-fuerte);
+  border-radius: var(--radio-l);
+  background: var(--fondo);
+  box-shadow: var(--sombra-1);
+}
+
+.cabeza { display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-3); }
+.cabeza > div { flex: 1 1 18rem; }
+.cabeza p { margin: 0; }
+.cabeza h2 { font-size: var(--fs-h2); }
+.bloqueConcepto { padding-top: var(--esp-4); border-top: var(--borde); }

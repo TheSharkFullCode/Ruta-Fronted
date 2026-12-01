@@ -1,0 +1,44 @@
+.recorrido { display: grid; gap: var(--esp-5); padding-block: var(--esp-5) var(--esp-8); }
+
+.cabecera { display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-4); }
+.textoCabecera { display: grid; flex: 1 1 22rem; gap: var(--esp-1); }
+.textoCabecera p { margin: 0; }
+.textoCabecera a { color: inherit; }
+.titulo { font-size: var(--fs-h2); }
+.barras { display: grid; flex: 0 1 16rem; gap: var(--esp-1); font-size: var(--fs-peque); color: var(--texto-suave); }
+
+.cuerpo { display: grid; grid-template-columns: 15rem minmax(0, 1fr); align-items: start; gap: var(--esp-5); }
+.indice { min-width: 0; position: sticky; top: calc(var(--alto-cabecera) + var(--esp-3)); padding: var(--esp-3); border-radius: var(--radio-l); background: var(--fondo-suave); }
+.indice ol { display: grid; gap: var(--esp-1); margin: 0; padding: 0; list-style: none; }
+
+.enlacePaso { display: flex; gap: var(--esp-2); padding: var(--esp-2); border-radius: var(--radio-m); color: var(--texto-suave); font-size: var(--fs-peque); text-decoration: none; }
+
+.enlacePaso:hover { background: var(--fondo); }
+.hechoPaso { color: var(--menta-texto); }
+.enlacePaso[aria-current='step'] { background: var(--c-suave); color: var(--c-texto); font-weight: 700; }
+
+.paso {
+  container-type: inline-size;
+  display: grid;
+  gap: var(--esp-4);
+  padding: var(--esp-6);
+  border: var(--borde);
+  border-top: var(--grosor-acento) solid var(--c-fuerte);
+  border-radius: var(--radio-l);
+  background: var(--fondo);
+  box-shadow: var(--sombra-1);
+}
+
+.etiquetaPaso { margin: 0; font-size: var(--fs-peque); font-weight: 700; color: var(--c-texto); }
+.tituloPaso { font-size: var(--fs-h2); }
+
+.navegacion { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--esp-3); padding-top: var(--esp-4); border-top: var(--borde); }
+.derecha { display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-3); }
+.saltar { color: var(--texto-suave); font-size: var(--fs-peque); }
+
+@media (max-width: 56rem) {
+  .cuerpo { grid-template-columns: minmax(0, 1fr); }
+  .indice { position: static; }
+  .indice ol { display: flex; overflow-x: auto; }
+  .enlacePaso { white-space: nowrap; }
+}

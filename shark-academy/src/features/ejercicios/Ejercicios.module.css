@@ -1,0 +1,18 @@
+.controles, .contenido { grid-column: 1 / -1; }
+.controles { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--esp-3); }
+.contenido { display: grid; gap: var(--esp-6); }
+
+.barras {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--esp-5);
+  padding: var(--esp-5);
+  border-radius: var(--radio-l);
+  background: var(--c-suave);
+}
+
+.barras > div { display: grid; gap: var(--esp-2); }
+.barras p { margin: 0; color: var(--c-texto); }
+.leccion { display: grid; gap: var(--esp-4); }
+.titulo { display: flex; align-items: center; gap: var(--esp-2); font-size: var(--fs-h3); }
+.lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); align-items: start; gap: var(--esp-4); }

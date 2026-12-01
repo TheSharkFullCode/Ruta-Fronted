@@ -1,0 +1,24 @@
+.pildora {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-2);
+  padding: var(--esp-1) var(--esp-3);
+  border: var(--borde);
+  border-radius: var(--radio-total);
+  background: var(--fondo);
+  color: var(--texto);
+  font-size: var(--fs-peque);
+  text-decoration: none;
+}
+
+.pildora:hover { border-color: var(--primario); }
+
+.barra {
+  inline-size: 4rem;
+  block-size: 0.45rem;
+  overflow: hidden;
+  border-radius: var(--radio-total);
+  background: var(--azul-12);
+}
+
+.barra span { display: block; block-size: 100%; background: var(--grad-frio); }
